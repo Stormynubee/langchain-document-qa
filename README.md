@@ -1,5 +1,7 @@
 # LangChain Document QA
 
+[![Tests](https://github.com/Stormynubee/langchain-document-qa/actions/workflows/tests.yml/badge.svg)](https://github.com/Stormynubee/langchain-document-qa/actions/workflows/tests.yml)
+
 A Retrieval-Augmented Generation (RAG) CLI query tool built in 2023 using LangChain concepts, implemented directly with Python's standard library and `pypdf`.
 
 ## Capabilities
